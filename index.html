@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-900 text-white flex items-center justify-center min-h-screen">
+
+    <div class="container bg-gray-800 p-8 rounded-lg shadow-lg w-full max-w-2xl">
+        <h1 class="text-3xl font-bold text-center mb-6">Todo List</h1>
+
+        <form id="todo-form" class="flex flex-col sm:flex-row gap-4 mb-4">
+            <input 
+                type="text" 
+                id="todo-input" 
+                placeholder="Add a todo..." 
+                class="flex-grow p-3 bg-gray-700 rounded-md border border-gray-600 focus:outline-none focus:ring-2 focus:ring-purple-500"
+            >
+            <input 
+                type="date" 
+                id="todo-date" 
+                class="p-3 bg-gray-700 rounded-md border border-gray-600 focus:outline-none focus:ring-2 focus:ring-purple-500"
+            >
+            <button 
+                type="submit" 
+                class="bg-purple-600 hover:bg-purple-700 p-3 rounded-md font-bold text-xl"
+            >+</button>
+        </form>
+
+        <div class="flex justify-between items-center mb-4">
+            <button id="filter-btn" class="bg-gray-600 hover:bg-gray-700 px-4 py-2 rounded-md">Filter</button>
+            <button id="delete-all-btn" class="bg-red-600 hover:bg-red-700 px-4 py-2 rounded-md">Delete All</button>
+        </div>
+
+        <div class="grid grid-cols-4 gap-4 text-gray-400 font-bold border-b border-gray-700 pb-2 mb-2">
+            <div>TASK</div>
+            <div>DUE DATE</div>
+            <div>STATUS</div>
+            <div>ACTIONS</div>
+        </div>
+
+        <div id="todo-list">
+            <div id="no-task-message" class="text-center text-gray-500 py-4">No task found</div>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
